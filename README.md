@@ -1,10 +1,10 @@
-# 🏥 MediFlow HMS — Hospital Management System
+ 🏥 MediFlow HMS — Hospital Management System
 
 A complete web-based hospital management system built with PHP, HTML, CSS, and JavaScript (no frameworks required).
 
 ---
 
-## 📋 Features
+📋 Features
 
 | Module | Description |
 |--------|-------------|
@@ -111,6 +111,22 @@ Arrival
 
 ---
 
-## 📞 Support
+ 📞 Support
 
 System built for educational and healthcare use. Customize as needed for your facility's requirements.
+
+ Author
+
+Elizabeth Mramba
+14325044/T.24
+BSC.MICT( BACHELOR OF SCIENCE IN MATHEMATICS AND INFORMATION COMPUTER TECHNOLOGY WITH EDUCATION
+
+Hospital Management System Project
+
+---
+
+ License
+
+This project was developed for educational, learning, and demonstration purposes.
+
+© 2026 LizabethTech. All Rights Reserved.
